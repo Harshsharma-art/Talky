@@ -1,0 +1,31 @@
+import React, { Profiler } from 'react'
+import Home from "./components/Home";
+import LoginPage from "./components/LoginPage";
+import SignupPage from "./components/SignupPage";
+import Community from "./components/Community";
+import Profile from "./components/Profile";
+import Conversation from './components/Conversation';
+import Window from './components/Window';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import '@fortawesome/fontawesome-free/css/all.min.css';
+
+
+
+ const App = () => {
+  return (
+    <>
+     <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<LoginPage/>} />
+        <Route path="/signup" element={<SignupPage/>}/>
+        <Route path="/community" element={<Community/>}/>
+        <Route path="/profile" element={<Profile/>}/>
+        <Route path="/conversation" element={<Conversation />} />
+        <Route path="/window" element={<Window/>} />
+      </Routes>
+    </Router>
+    </>
+  )
+}
+export default App
