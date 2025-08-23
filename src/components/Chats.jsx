@@ -1,6 +1,7 @@
 import React,{useState} from 'react'
 import avator from '../assets/avator.webp';
 import { useNavigate } from 'react-router-dom';
+import NavbarExample from "./NavbarExample";
 
 
 import {
@@ -33,9 +34,12 @@ const Chats = () => {
 
   return (
     <>
-   <div className="absolute flex-wrap grid grid-cols-6 gap-4 ml-1 mx-84 mt-5 px-3 py-1 w-4xl">
+    <NavbarExample/>
+    <div className="bg-gray-500  ">
+    <div className=" ml-4 my-1 pt-3 mr-4 bg-gray-500 "><h2><b>Chats</b></h2>
+   <div className=" bg-gray-500 absolute flex-wrap grid grid-cols-6 -gap-2 -ml-4 mx-84 pt-5 w-full h-full -mt-2 px-3 py-1 ">
 
-  <CCard className="w-30 hover:shadow-lg transition cursor-default">
+  <CCard className="bg-gray-500 w-30 h-50 ml-3 hover:shadow-lg gap-1 transition cursor-default ">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -63,7 +67,7 @@ const Chats = () => {
 
 
 
- <CCard className="w-30 hover:shadow-lg transition cursor-default">
+ <CCard className="w-30 h-50 hover:shadow-lg transition cursor-default">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -90,7 +94,7 @@ const Chats = () => {
     </CCard>
 
 
-     <CCard className="w-30 hover:shadow-lg transition cursor-default">
+     <CCard className="w-30 h-50 hover:shadow-lg transition cursor-default">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -117,9 +121,7 @@ const Chats = () => {
     </CCard>
 
 
-
-
-  <CCard className="w-30 hover:shadow-lg transition cursor-default">
+  <CCard className="w-30 h-50 hover:shadow-lg transition cursor-default">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -145,7 +147,7 @@ const Chats = () => {
       </CCardBody>
     </CCard>
 
- <CCard className="w-30 hover:shadow-lg transition cursor-default">
+ <CCard className="w-30 h-50 hover:shadow-lg transition cursor-default">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -171,10 +173,7 @@ const Chats = () => {
       </CCardBody>
     </CCard>
 
-
-
-
- <CCard className="w-30 hover:shadow-lg transition cursor-default">
+ <CCard className="w-30 h-50 hover:shadow-lg transition cursor-default">
       {/* Avatar Clicks to Profile */}
       <img
         src={avator}
@@ -199,9 +198,9 @@ const Chats = () => {
         </CBadge>
       </CCardBody>
     </CCard>
-
     </div>
-
+   </div>
+    </div>
     </>
   )
 }

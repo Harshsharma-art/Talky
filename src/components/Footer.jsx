@@ -39,7 +39,7 @@ const Footer = () => {
           <div>
             <h4 className="text-lg font-bold mb-2">Connect with Us</h4>
             <p className="text-sm">Email: support@talky.com</p>
-            <div className="flex justify-center md:justify-start gap-4 mt-4 text-xl ml-28">
+            <div className="flex justify-center md:justify-start gap-4 mt-4 text-xl ml-36">
               <CLink href="#"><i className="fab fa-facebook hover:text-blue-700"></i></CLink>
               <CLink href="#"><i className="fab fa-twitter hover:text-sky-500"></i></CLink>
               <CLink href="#"><i className="fab fa-instagram hover:text-pink-600"></i></CLink>

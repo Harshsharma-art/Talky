@@ -6,6 +6,7 @@ import Community from "./components/Community";
 import Profile from "./components/Profile";
 import Conversation from './components/Conversation';
 import Window from './components/Window';
+import Chats from './components/Chats';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import '@fortawesome/fontawesome-free/css/all.min.css';
 
@@ -23,6 +24,7 @@ import '@fortawesome/fontawesome-free/css/all.min.css';
         <Route path="/profile" element={<Profile/>}/>
         <Route path="/conversation" element={<Conversation />} />
         <Route path="/window" element={<Window/>} />
+        <Route path="/chats" element={<Chats/>} />
       </Routes>
     </Router>
     </>
