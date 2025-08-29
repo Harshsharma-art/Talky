@@ -40,8 +40,7 @@ const LoginPage = () => {
 
       // Save token and redirect
       localStorage.setItem("token", data.token);
-      alert("Login successful!");
-      navigate("/Chats");
+      navigate("/practice");
     } catch (err) {
       setError("Network error, please try again.");
       setLoading(false);

@@ -27,7 +27,7 @@ const InfoCardGroup = () => {
 
   return (
     <CCard className="p-6 mt-35  mx-8 shadow-xl rounded-2xl bg-white transition-all duration-300 ease-in-out">
-      <h2 className="text-2xl font-semibold mb-6 text-center bg-gray-300 text-gray-800">Info Section </h2>
+      <h2 className="text-2xl font-semibold mb-6 text-center  text-gray-800">Info Section </h2>
       <br/>
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {cardData.map((card, index) => (

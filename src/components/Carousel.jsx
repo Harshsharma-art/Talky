@@ -7,10 +7,10 @@ import cloud from '../assets/cloud.jpeg';
 const Carousel = () => {
   return (
 
-  <div className="ml-45 w-250  min-h-1/4 ... mt-25 bg-white rounded-2xl ">
+  <div className="ml-50 w-250  min-h-1/4 ... mt-25 bg-white rounded-2xl  ">
     <CCarousel controls indicators  className="">
       <CCarouselItem>
-        <CImage className="w-250 h-150 shadow-xl rounded-2xl bg-white transition-all duration-300 ease-in-out" src={cloud} alt="slide 1" />
+        <CImage className="w-250 h-150 shadow-xl rounded-2xl bg-white transition-all duration-300 ease-in-out" src={cloud} alt="slide 1"  />
          <CCarouselCaption className="mb-35 font-serif"> 
           <h5>first slide label</h5>
           <br/>

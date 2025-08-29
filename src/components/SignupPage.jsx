@@ -60,7 +60,6 @@ const SignupPage = () => {
 
       // Signup successful, save token & redirect
       localStorage.setItem("token", data.token);
-      alert("Signup successful! Redirecting...");
       navigate("/login"); // redirect to login or home
 
     } catch (err) {

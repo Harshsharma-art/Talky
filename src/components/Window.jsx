@@ -16,7 +16,7 @@ const navigate = useNavigate();
     { name: "Rahul", time: "11:04 AM", message: "Don't forget placement form" },
   ];
 
-  const onChange = g;
+
 
   return (
  <div className=' bg-gray-400'>
@@ -30,7 +30,7 @@ const navigate = useNavigate();
             key={index}
             className="flex justify-between items-center p-2 mb-2 rounded-lg hover:bg-gray-200 cursor-pointer transition"
           >
-            <div className='-p-1 ' onChange={h}>
+            <div className='-p-1 '>
               <h5 className="font-semibold">{chat.name}</h5>
               <p className="text-xs text-gray-600">{chat.message}</p>
             </div>

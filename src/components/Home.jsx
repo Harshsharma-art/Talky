@@ -1,7 +1,7 @@
 import React from 'react'
 
 import NavbarExample from "./NavbarExample";
-import Chats from "./Chats";
+
 import Footer from "./Footer";
 import ChatWidget from "./ChatWidget";
 import Carousel from "./Carousel";

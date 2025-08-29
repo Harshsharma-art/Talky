@@ -36,6 +36,9 @@ import { cilCloudDownload, cilLayers, cilPuzzle, cilSpeedometer } from '@coreui/
 
  const NavbarExample = () => {
   const [visible, setVisible] = useState(false)
+  const [isLoggedIn, setIsLoggedIn] = useState(false);
+
+
   const navigate = useNavigate();
   return (
     <div className=" ">
@@ -57,8 +60,7 @@ import { cilCloudDownload, cilLayers, cilPuzzle, cilSpeedometer } from '@coreui/
           </CNavbarNav>
 
 
-
-  <div className="w-25 h-8 -mt-9 -px-5 -py-1 ml-165 bg-transparent border-end rounded-b-2xl font-bold" >
+     <div className="w-25 h-8 -mt-9 -px-5 -py-1 ml-165 bg-transparent border-end  rounded-b-2xl font-bold" >
     <CSidebar className=" -px-5 -py-1 border-end rounded-b-sm ">
       <CSidebarNav>
         <CNavGroup
@@ -101,17 +103,34 @@ import { cilCloudDownload, cilLayers, cilPuzzle, cilSpeedometer } from '@coreui/
     </CSidebar>
     </div>
 
-             <button className=" px-3 py-2 mx-3 rounded bg-primary ms-auto font-bold text-white" 
-        onClick={() => navigate('/login')}
-      >
+             {isLoggedIn ? (
+  <button
+    className="px-4 py-2 mx-3 rounded bg-red-500 font-bold text-white"
+    onClick={() => {
+      setIsLoggedIn(false);
+      navigate('/login');
+    }}
+  >
+    Sign Out
+  </button>
+) : (
+  <>
+    <button
+      className="px-3 py-2 mx-3 rounded bg-primary font-bold text-white"
+      onClick={() => navigate('/login')}
+    >
       Login
-      </button>
+    </button>
 
-      <button className=" px-4 py-2 mr-3 h-10 rounded bg-primary ms-auto font-bold text-white" 
-        onClick={() => navigate('/signup')}
-      >
+    <button
+      className="px-4 py-2 mr-3 h-10 rounded bg-primary font-bold text-white"
+      onClick={() => navigate('/signup')}
+    >
       Signup
-      </button>
+    </button>
+  </>
+)}
+
 
         </CCollapse>
       </CContainer>
