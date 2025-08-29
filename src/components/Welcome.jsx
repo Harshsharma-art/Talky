@@ -1,5 +1,5 @@
 import React from 'react'
-import WelcomeImage from '../assets/WelcomeImage.png';
+import WelcomeImage from '../assets/welcomeImage.png';
 import { CImage } from '@coreui/react';
 const Welcome = () => {
   return (
